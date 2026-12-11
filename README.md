@@ -1,5 +1,12 @@
 # Monthly Payroll Run (n8n: Zoho People → Zoho Payroll)
 
+demo:
+
+
+https://github.com/user-attachments/assets/2af8269b-3996-4ca7-bf4c-3257bd7c23c6
+
+
+
 An n8n workflow that prepares last month's payroll in Zoho Payroll from the attendance recorded in
 Zoho People, for a company in India. On the 4th of every month at 14:00 India Standard Time (IST,
 UTC+5:30), the workflow:
