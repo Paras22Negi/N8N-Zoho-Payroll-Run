@@ -1,0 +1,7 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented.",
+  "holidays": [
+    {"Name": "Company Holiday", "Date": "09-Nov-2026", "Session": 0, "isRestrictedHoliday": false},
+    {"Name": "Half-day Holiday", "Date": "13-Nov-2026", "Session": 2, "isRestrictedHoliday": false}
+  ]
+}

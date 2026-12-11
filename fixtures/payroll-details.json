@@ -1,0 +1,267 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented. One entry per Payroll employee_id: what each of the three Payroll calls returns.",
+  "PE-101": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-101",
+        "employee_number": "EMP-001",
+        "first_name": "Employee",
+        "last_name": "A",
+        "employee_name": "Employee A",
+        "work_mail": "employee.a@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Operations",
+        "designation_name": "Associate",
+        "date_of_joining": "2024-04-01",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Office A", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "000011112222"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-101", "employee_number": "EMP-001", "ctc": 600000, "monthly_gross_amount": 50000, "monthly_salary": 50000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-101",
+        "employee_number": "EMP-001",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  },
+  "PE-102": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-102",
+        "employee_number": "EMP-002",
+        "first_name": "Employee",
+        "last_name": "B",
+        "employee_name": "Employee B",
+        "work_mail": "employee.b@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Engineering",
+        "designation_name": "Developer",
+        "date_of_joining": "2026-11-16",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Remote (WFH)", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "000011112222"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-102", "employee_number": "EMP-002", "ctc": 480000, "monthly_gross_amount": 40000, "monthly_salary": 40000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-102",
+        "employee_number": "EMP-002",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  },
+  "PE-103": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-103",
+        "employee_number": "EMP-003",
+        "first_name": "Employee",
+        "last_name": "C",
+        "employee_name": "Employee C",
+        "work_mail": "employee.c@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Operations",
+        "designation_name": "Supervisor",
+        "date_of_joining": "2025-01-15",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Site B", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "000011112222"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-103", "employee_number": "EMP-003", "ctc": 720000, "monthly_gross_amount": 60000, "monthly_salary": 60000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-103",
+        "employee_number": "EMP-003",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  },
+  "PE-104": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-104",
+        "employee_number": "EMP-004",
+        "first_name": "Employee",
+        "last_name": "D",
+        "employee_name": "Employee D",
+        "work_mail": "employee.d@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Finance",
+        "designation_name": "Accountant",
+        "date_of_joining": "2023-07-01",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Office A", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "000011112222"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-104", "employee_number": "EMP-004", "ctc": 600000, "monthly_gross_amount": 50000, "monthly_salary": 50000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-104",
+        "employee_number": "EMP-004",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  },
+  "PE-105": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-105",
+        "employee_number": "EMP-005",
+        "first_name": "Employee",
+        "last_name": "E",
+        "employee_name": "Employee E",
+        "work_mail": "employee.e@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Sales",
+        "designation_name": "Executive",
+        "date_of_joining": "2024-02-01",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Office Z", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "000011112222"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-105", "employee_number": "EMP-005", "ctc": 480000, "monthly_gross_amount": 40000, "monthly_salary": 40000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-105",
+        "employee_number": "EMP-005",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  },
+  "PE-106": {
+    "get_employee": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-106",
+        "employee_number": "EMP-006",
+        "first_name": "Employee",
+        "last_name": "F",
+        "employee_name": "Employee F",
+        "work_mail": "employee.f@example.com",
+        "employee_status": "Active",
+        "employee_type": "permanent",
+        "department_name": "Quality",
+        "designation_name": "Analyst",
+        "date_of_joining": "2025-03-10",
+        "work_location_details": {"work_location_id": "WL-1", "work_location_name": "Office A", "state_code": "XX"},
+        "payment_mode": "direct_deposit",
+        "bank_account_number": "0000-1111-3333"
+      }
+    },
+    "salary": {
+      "code": 0,
+      "message": "success",
+      "employee": {"employee_id": "PE-106", "employee_number": "EMP-006", "ctc": 720000, "monthly_gross_amount": 60000, "monthly_salary": 60000}
+    },
+    "statutory": {
+      "code": 0,
+      "message": "success",
+      "employee": {
+        "employee_id": "PE-106",
+        "employee_number": "EMP-006",
+        "is_eligible_for_pf": true,
+        "uan": "100000000001",
+        "pf_account_number": "XX/SMPL/0000001/000/0000001",
+        "is_eligible_for_esi": false,
+        "esi_number": "",
+        "is_eligible_for_eps": true,
+        "can_contribute_to_eps_on_higher_wages": false,
+        "is_eligible_for_pt": true,
+        "is_eligible_for_lwf": false
+      }
+    }
+  }
+}

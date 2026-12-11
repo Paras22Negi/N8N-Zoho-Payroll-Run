@@ -1,0 +1,76 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented. Run date 4 Dec 2026: LV-1 (requested 20 Nov, 3 days) and LV-3 (half day, no Days map) are older than this month; LV-2 was requested on 2 Dec; LV-4 is already approved.",
+  "response": {
+    "result": {
+      "records": {
+        "LV-1": {
+          "ApprovalStatus": "Pending",
+          "DateOfRequest": "20-Nov-2026",
+          "Employee.ID": "50004",
+          "EmployeeId": "EMP-004",
+          "Employee": "Employee D EMP-004",
+          "ZUID": 70004,
+          "Leavetype.ID": "LT-1",
+          "Leavetype": "Casual Leave",
+          "Type": "Paid",
+          "Unit": "Day",
+          "From": "25-Nov-2026",
+          "To": "27-Nov-2026",
+          "Days": {
+            "25-Nov-2026": {"LeaveCount": "1.0"},
+            "26-Nov-2026": {"LeaveCount": "1.0"},
+            "27-Nov-2026": {"LeaveCount": "1.0"}
+          }
+        },
+        "LV-2": {
+          "ApprovalStatus": "Pending",
+          "DateOfRequest": "02-Dec-2026",
+          "Employee.ID": "50001",
+          "EmployeeId": "EMP-001",
+          "Employee": "Employee A EMP-001",
+          "ZUID": 70001,
+          "Leavetype.ID": "LT-1",
+          "Leavetype": "Casual Leave",
+          "Type": "Paid",
+          "Unit": "Day",
+          "From": "10-Dec-2026",
+          "To": "10-Dec-2026",
+          "Days": {
+            "10-Dec-2026": {"LeaveCount": "1.0"}
+          }
+        },
+        "LV-3": {
+          "ApprovalStatus": "Pending",
+          "DateOfRequest": "28-Nov-2026",
+          "Employee.ID": "50006",
+          "EmployeeId": "EMP-006",
+          "Employee": "Employee F EMP-006",
+          "ZUID": 70006,
+          "Leavetype.ID": "LT-2",
+          "Leavetype": "Leave Without Pay",
+          "Type": "Unpaid",
+          "Unit": "Day",
+          "From": "30-Nov-2026",
+          "To": "30-Nov-2026"
+        },
+        "LV-4": {
+          "ApprovalStatus": "Approved",
+          "DateOfRequest": "05-Nov-2026",
+          "Employee.ID": "50003",
+          "EmployeeId": "EMP-003",
+          "Employee": "Employee C EMP-003",
+          "ZUID": 70003,
+          "Leavetype.ID": "LT-1",
+          "Leavetype": "Casual Leave",
+          "Type": "Paid",
+          "Unit": "Day",
+          "From": "12-Nov-2026",
+          "To": "12-Nov-2026",
+          "Days": {
+            "12-Nov-2026": {"LeaveCount": "1.0"}
+          }
+        }
+      }
+    }
+  }
+}

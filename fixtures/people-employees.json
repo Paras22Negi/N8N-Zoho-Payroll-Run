@@ -1,0 +1,135 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented.",
+  "response": {
+    "result": [
+      {
+        "50001": [
+          {
+            "EmployeeID": "EMP-001",
+            "FirstName": "Employee",
+            "LastName": "A",
+            "EmailID": "employee.a@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "01-Apr-2024",
+            "Dateofexit": "",
+            "LocationName": "Office A",
+            "Department": "Operations",
+            "Designation": "Associate",
+            "Zoho_ID": "50001",
+            "ZUID": 70001,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      },
+      {
+        "50002": [
+          {
+            "EmployeeID": "EMP-002",
+            "FirstName": "Employee",
+            "LastName": "B",
+            "EmailID": "employee.b@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "16-Nov-2026",
+            "Dateofexit": "",
+            "LocationName": "Remote (WFH)",
+            "Department": "Engineering",
+            "Designation": "Developer",
+            "Zoho_ID": "50002",
+            "ZUID": 70002,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      },
+      {
+        "50003": [
+          {
+            "EmployeeID": "EMP-003",
+            "FirstName": "Employee",
+            "LastName": "C",
+            "EmailID": "employee.c@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "15-Jan-2025",
+            "Dateofexit": "",
+            "LocationName": "Site B",
+            "Department": "Operations",
+            "Designation": "Supervisor",
+            "Zoho_ID": "50003",
+            "ZUID": 70003,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      },
+      {
+        "50004": [
+          {
+            "EmployeeID": "EMP-004",
+            "FirstName": "Employee",
+            "LastName": "D",
+            "EmailID": "employee.d@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "01-Jul-2023",
+            "Dateofexit": "",
+            "LocationName": "Office A",
+            "Department": "Finance",
+            "Designation": "Accountant",
+            "Zoho_ID": "50004",
+            "ZUID": 70004,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      },
+      {
+        "50005": [
+          {
+            "EmployeeID": "EMP-005",
+            "FirstName": "Employee",
+            "LastName": "E",
+            "EmailID": "employee.e@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "01-Feb-2024",
+            "Dateofexit": "",
+            "LocationName": "Office Z",
+            "Department": "Sales",
+            "Designation": "Executive",
+            "Zoho_ID": "50005",
+            "ZUID": 70005,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      },
+      {
+        "50006": [
+          {
+            "EmployeeID": "EMP-006",
+            "FirstName": "Employee",
+            "LastName": "F",
+            "EmailID": "employee.f@example.com",
+            "Employeestatus": "Active",
+            "Dateofjoining": "10-Mar-2025",
+            "Dateofexit": "",
+            "LocationName": "Office A",
+            "Department": "Quality",
+            "Designation": "Analyst",
+            "Zoho_ID": "50006",
+            "ZUID": 70006,
+            "Account_Number": "0000 1111 2222",
+            "Bank_Name1": "Sample Bank",
+            "IFSC_Code": "ABCD0000001"
+          }
+        ]
+      }
+    ],
+    "message": "Data fetched successfully",
+    "status": 0
+  }
+}

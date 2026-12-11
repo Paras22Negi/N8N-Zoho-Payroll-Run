@@ -1,0 +1,56 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented.",
+  "code": 0,
+  "message": "success",
+  "employees": [
+    {
+      "employee_id": "PE-101",
+      "employee_number": "EMP-001",
+      "employee_name": "Employee A",
+      "work_mail": "employee.a@example.com",
+      "date_of_joining": "2024-04-01",
+      "employee_status": "Active"
+    },
+    {
+      "employee_id": "PE-102",
+      "employee_number": "EMP-002",
+      "employee_name": "Employee B",
+      "work_mail": "employee.b@example.com",
+      "date_of_joining": "2026-11-16",
+      "employee_status": "Active"
+    },
+    {
+      "employee_id": "PE-103",
+      "employee_number": "EMP-003",
+      "employee_name": "Employee C",
+      "work_mail": "employee.c@example.com",
+      "date_of_joining": "2025-01-15",
+      "employee_status": "Active"
+    },
+    {
+      "employee_id": "PE-104",
+      "employee_number": "EMP-004",
+      "employee_name": "Employee D",
+      "work_mail": "employee.d@example.com",
+      "date_of_joining": "2023-07-01",
+      "employee_status": "Active"
+    },
+    {
+      "employee_id": "PE-105",
+      "employee_number": "EMP-005",
+      "employee_name": "Employee E",
+      "work_mail": "employee.e@example.com",
+      "date_of_joining": "2024-02-01",
+      "employee_status": "Active"
+    },
+    {
+      "employee_id": "PE-106",
+      "employee_number": "EMP-006",
+      "employee_name": "Employee F",
+      "work_mail": "employee.f@example.com",
+      "date_of_joining": "2025-03-10",
+      "employee_status": "Active"
+    }
+  ],
+  "page_context": {"page": 1, "per_page": 0, "has_more_page": false}
+}

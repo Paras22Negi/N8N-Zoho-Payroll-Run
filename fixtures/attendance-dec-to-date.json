@@ -1,0 +1,83 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented. Current month so far: 01-Dec-2026 to 04-Dec-2026. Employee C was absent on 2 Dec; Employee E (not in the payroll population) on 1-2 Dec.",
+  "summaryReport": [
+    {
+      "employeeId": "EMP-001",
+      "emailId": "employee.a@example.com",
+      "name": "Employee A",
+      "erecno": "50001",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 4,
+      "absentDays": 0,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    },
+    {
+      "employeeId": "EMP-002",
+      "emailId": "employee.b@example.com",
+      "name": "Employee B",
+      "erecno": "50002",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 4,
+      "absentDays": 0,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    },
+    {
+      "employeeId": "EMP-003",
+      "emailId": "employee.c@example.com",
+      "name": "Employee C",
+      "erecno": "50003",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 3,
+      "absentDays": 1,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    },
+    {
+      "employeeId": "EMP-004",
+      "emailId": "employee.d@example.com",
+      "name": "Employee D",
+      "erecno": "50004",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 4,
+      "absentDays": 0,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    },
+    {
+      "employeeId": "EMP-005",
+      "emailId": "employee.e@example.com",
+      "name": "Employee E",
+      "erecno": "50005",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 2,
+      "absentDays": 2,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    },
+    {
+      "employeeId": "EMP-006",
+      "emailId": "employee.f@example.com",
+      "name": "Employee F",
+      "erecno": "50006",
+      "totalDays": 4,
+      "expectedWorkingDays": 4,
+      "presentDays": 4,
+      "absentDays": 0,
+      "paidLeaveDays": 0,
+      "LOPDays": 0,
+      "totalUnPaidOffDays": 0
+    }
+  ]
+}

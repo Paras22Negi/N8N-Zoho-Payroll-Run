@@ -1,0 +1,13 @@
+{
+  "_comment": "SAMPLE data. Every name, id, number and amount is invented. The scripted Payroll in tests/harness.mjs returns this list, keeps only employees that were written, and recomputes paid_days from what was saved.",
+  "code": 0,
+  "message": "success",
+  "employees": [
+    {"employee_id": "PE-101", "employee_name": "Employee A", "base_days": 19.5, "working_days": 19.5, "lop_days": 0, "paid_days": 19.5},
+    {"employee_id": "PE-102", "employee_name": "Employee B", "base_days": 19.5, "working_days": 11, "lop_days": 0, "paid_days": 11},
+    {"employee_id": "PE-103", "employee_name": "Employee C", "base_days": 19.5, "working_days": 19.5, "lop_days": 1.5, "paid_days": 18},
+    {"employee_id": "PE-104", "employee_name": "Employee D", "base_days": 19.5, "working_days": 19.5, "lop_days": 0, "paid_days": 19.5},
+    {"employee_id": "PE-106", "employee_name": "Employee F", "base_days": 19.5, "working_days": 19.5, "lop_days": 0, "paid_days": 19.5}
+  ],
+  "page_context": {"page": 1, "per_page": 200, "has_more_page": false}
+}
